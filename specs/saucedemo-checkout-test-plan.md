@@ -12,7 +12,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 1.1. should show the added product details and allow continuing shopping or checkout
 
-**File:** `tests/saucedemo-checkout/cart-review.spec.js`
+**File:** `tests/saucedemo-checkout/cart-review.spec.ts`
 
 **Steps:**
   1. Sign in as standard_user / secret_sauce and add Sauce Labs Backpack to the cart.
@@ -28,7 +28,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 1.2. should prevent checkout when the cart is empty
 
-**File:** `tests/saucedemo-checkout/empty-cart.spec.js`
+**File:** `tests/saucedemo-checkout/empty-cart.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, open the cart, and remove the item.
@@ -38,7 +38,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 1.3. should return to the cart when checkout is cancelled from the information page
 
-**File:** `tests/saucedemo-checkout/cancel-checkout.spec.js`
+**File:** `tests/saucedemo-checkout/cancel-checkout.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, open the cart, choose Checkout, then choose Cancel.
@@ -50,7 +50,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 2.1. should identify each missing required checkout field
 
-**File:** `tests/saucedemo-checkout/required-fields.spec.js`
+**File:** `tests/saucedemo-checkout/required-fields.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, open Checkout, and submit with all three fields blank.
@@ -62,11 +62,11 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 2.2. should reject malformed checkout information
 
-**File:** `tests/saucedemo-checkout/invalid-data.spec.js`
+**File:** `tests/saucedemo-checkout/invalid-data.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, open Checkout, and enter punctuation-only names and a malformed postal code such as '!!!'.
-    - expect: Invalid data is rejected with a clear validation message and the flow does not advance, as required by AC5. Record any acceptance of malformed values as a defect.
+    - expect: Invalid data is rejected with a clear validation message and the flow does not advance, as required by AC5. Record any acceptance of malformed values as a defect against the story.
   2. Replace values with valid First Name, Last Name, and postal code, then continue.
     - expect: The checkout overview is displayed.
 
@@ -76,7 +76,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 3.1. should show order items, payment, shipping, subtotal, tax, and total
 
-**File:** `tests/saucedemo-checkout/order-overview.spec.js`
+**File:** `tests/saucedemo-checkout/order-overview.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, open Checkout, enter QA Tester and postal code 12345, then continue.
@@ -88,7 +88,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 3.2. should confirm the order and clear the cart
 
-**File:** `tests/saucedemo-checkout/order-completion.spec.js`
+**File:** `tests/saucedemo-checkout/order-completion.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, enter valid checkout details, continue to the overview, and choose Finish.
@@ -99,7 +99,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 3.3. should preserve checkout navigation when using browser back
 
-**File:** `tests/saucedemo-checkout/browser-back.spec.js`
+**File:** `tests/saucedemo-checkout/browser-back.spec.ts`
 
 **Steps:**
   1. Sign in, add Sauce Labs Backpack, open Checkout, enter valid details, and continue to the overview.
@@ -113,7 +113,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 4.1. should require login to access checkout
 
-**File:** `tests/saucedemo-checkout/checkout-access.spec.js`
+**File:** `tests/saucedemo-checkout/checkout-access.spec.ts`
 
 **Steps:**
   1. While signed out, navigate directly to the checkout information URL https://www.saucedemo.com/checkout-step-one.html.
@@ -121,7 +121,7 @@ Validate the SauceDemo checkout from cart review through order confirmation agai
 
 #### 4.2. should keep checkout usable at a mobile viewport
 
-**File:** `tests/saucedemo-checkout/mobile-checkout.spec.js`
+**File:** `tests/saucedemo-checkout/mobile-checkout.spec.ts`
 
 **Steps:**
   1. Set a mobile viewport, sign in, add Sauce Labs Backpack, and navigate through checkout information and overview.
